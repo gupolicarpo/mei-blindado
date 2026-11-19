@@ -25,3 +25,9 @@ dist-ssr
 *.sw?
 
 .vercel
+
+# Build do Android (artefatos)
+android/app/release/
+android/app/build/
+android/build/
+
