@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MEI Blindado | Politica de Privacidade</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #081520;
+        --panel: rgba(255, 255, 255, 0.96);
+        --panel-border: rgba(255, 255, 255, 0.72);
+        --primary: #4c60f7;
+        --primary-dark: #1f2a6b;
+        --text: #0f172a;
+        --muted: #64748b;
+        --surface: #f8fafc;
+        --line: #e2e8f0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background:
+          linear-gradient(135deg, rgba(6, 18, 32, 0.92) 0%, rgba(8, 21, 32, 0.78) 45%, rgba(12, 39, 58, 0.7) 100%),
+          url('/hero.png') center / cover no-repeat;
+        color: var(--text);
+      }
+
+      .overlay {
+        min-height: 100vh;
+        padding: 32px 16px;
+        background:
+          radial-gradient(circle at top left, rgba(125, 211, 252, 0.18), transparent 32%),
+          radial-gradient(circle at bottom right, rgba(76, 96, 247, 0.16), transparent 24%);
+      }
+
+      .shell {
+        width: min(980px, 100%);
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 24px;
+      }
+
+      .hero,
+      .panel {
+        border-radius: 32px;
+        overflow: hidden;
+        backdrop-filter: blur(18px);
+      }
+
+      .hero {
+        padding: 36px;
+        background: linear-gradient(145deg, rgba(9, 20, 36, 0.78), rgba(14, 39, 65, 0.72));
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        align-self: flex-start;
+        padding: 8px 12px;
+        border-radius: 999px;
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+      }
+
+      .hero h1 {
+        margin: 20px 0 12px;
+        font-size: clamp(34px, 5vw, 50px);
+        line-height: 0.98;
+        letter-spacing: -0.04em;
+      }
+
+      .hero p {
+        margin: 0;
+        color: rgba(255, 255, 255, 0.78);
+        line-height: 1.7;
+      }
+
+      .hero ul {
+        margin: 24px 0 0;
+        padding: 0;
+        list-style: none;
+        display: grid;
+        gap: 14px;
+      }
+
+      .hero li {
+        padding: 16px 18px;
+        border-radius: 20px;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .hero li strong {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 14px;
+      }
+
+      .hero li span {
+        color: rgba(255, 255, 255, 0.74);
+        font-size: 14px;
+        line-height: 1.55;
+      }
+
+      .panel {
+        padding: 28px;
+        background: var(--panel);
+        border: 1px solid var(--panel-border);
+        box-shadow: 0 30px 80px rgba(8, 21, 32, 0.28);
+      }
+
+      .panel h2 {
+        margin: 0 0 8px;
+        font-size: 28px;
+        line-height: 1.05;
+      }
+
+      .panel > p {
+        margin: 0 0 24px;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .section {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        padding: 18px;
+        margin-bottom: 16px;
+      }
+
+      .section h3 {
+        margin: 0 0 8px;
+        font-size: 16px;
+      }
+
+      .section p,
+      .section li {
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.6;
+      }
+
+      .section ul {
+        margin: 10px 0 0;
+        padding-left: 18px;
+      }
+
+      a {
+        color: var(--primary-dark);
+      }
+
+      .footer-note {
+        margin-top: 14px;
+        font-size: 12px;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      @media (max-width: 860px) {
+        .shell {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="overlay">
+      <div class="shell">
+        <section class="hero">
+          <div>
+            <div class="hero-badge">MEI Blindado</div>
+            <h1>Politica de Privacidade</h1>
+            <p>
+              Esta pagina explica como o MEI Blindado coleta, usa, armazena e protege os dados processados no app.
+            </p>
+            <ul>
+              <li>
+                <strong>Dados de conta</strong>
+                <span>Email, identificadores de usuario e, quando fornecido, nome e foto de perfil.</span>
+              </li>
+              <li>
+                <strong>Dados financeiros enviados pelo usuario</strong>
+                <span>Transacoes, categorias, comprovantes, imagens e PDFs usados para organizacao e analise fiscal.</span>
+              </li>
+              <li>
+                <strong>Processamento de IA</strong>
+                <span>Documentos e mensagens podem ser enviados a provedores de IA para leitura, OCR e respostas assistidas.</span>
+              </li>
+            </ul>
+          </div>
+          <p>Ultima atualizacao: 27/03/2026</p>
+        </section>
+
+        <section class="panel">
+          <h2>Como tratamos seus dados</h2>
+          <p>
+            O MEI Blindado foi criado para ajudar microempreendedores a acompanhar faturamento, compras, documentos e riscos fiscais.
+          </p>
+
+          <div class="section">
+            <h3>1. Dados coletados</h3>
+            <p>Podemos coletar os seguintes dados quando voce usa o app:</p>
+            <ul>
+              <li>dados de autenticacao, como email, identificador de usuario e login social;</li>
+              <li>dados de perfil, como nome e avatar, quando disponiveis;</li>
+              <li>transacoes financeiras cadastradas manualmente ou importadas;</li>
+              <li>arquivos, imagens e PDFs enviados para leitura e organizacao fiscal;</li>
+              <li>mensagens enviadas ao assistente dentro do app.</li>
+            </ul>
+          </div>
+
+          <div class="section">
+            <h3>2. Finalidades de uso</h3>
+            <ul>
+              <li>permitir login, manutencao da conta e sincronizacao na nuvem;</li>
+              <li>organizar receitas, despesas, categorias e calendario fiscal;</li>
+              <li>processar documentos, imagens e PDFs enviados pelo usuario;</li>
+              <li>gerar analises, resumos e assistencia com apoio de IA;</li>
+              <li>melhorar a estabilidade e seguranca do app.</li>
+            </ul>
+          </div>
+
+          <div class="section">
+            <h3>3. Compartilhamento com terceiros</h3>
+            <p>
+              O app utiliza servicos de terceiros para operacao tecnica, incluindo infraestrutura, autenticacao, banco de dados e processamento de IA.
+              Esses servicos recebem apenas os dados necessarios para executar a funcionalidade solicitada.
+            </p>
+          </div>
+
+          <div class="section">
+            <h3>4. Armazenamento e seguranca</h3>
+            <p>
+              Os dados sao transmitidos por conexoes seguras e armazenados em servicos contratados para autenticacao e banco de dados.
+              Mantemos controles para reduzir acesso indevido, perda ou divulgacao nao autorizada.
+            </p>
+          </div>
+
+          <div class="section">
+            <h3>5. Exclusao da conta e dos dados</h3>
+            <p>
+              O usuario pode solicitar a exclusao de conta e dados pelo app ou pela pagina publica de exclusao:
+              <a href="/account-deletion.html">/account-deletion.html</a>.
+            </p>
+          </div>
+
+          <div class="section">
+            <h3>6. Contato</h3>
+            <p>
+              Para assuntos relacionados a privacidade, revisao de dados ou exclusao de conta, utilize o canal de atendimento oficial informado pelo desenvolvedor no Google Play Console.
+            </p>
+          </div>
+
+          <p class="footer-note">
+            Esta politica pode ser atualizada para refletir melhorias do app, ajustes regulatórios ou mudancas nos servicos utilizados.
+          </p>
+        </section>
+      </div>
+    </div>
+  </body>
+  </html>

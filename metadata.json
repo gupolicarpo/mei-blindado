@@ -1,0 +1,7 @@
+{
+  "name": "MEI Blindado",
+  "description": "Assistente Financeiro Preventivo para Microempreendedores Individuais, focado em conformidade fiscal e proteção contra desenquadramento.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
